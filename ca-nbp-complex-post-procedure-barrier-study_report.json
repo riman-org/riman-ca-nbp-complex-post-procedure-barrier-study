@@ -855,5 +855,9 @@
       ],
       "conclusion": "Le NBP Complex de RIMAN démontre des performances techniques robustes et une crédibilité réglementaire exceptionnelle sur le marché canadien, notamment en ce qui concerne la tolérance Microfluidizer et la conformité à Santé Canada. Avec une moyenne composée de 3,72 et une grande satisfaction concernant les profils de texture et d'odeur, le produit répond aux attentes sensorielles clés pour les soins post-procédure. Cependant, le NPS négatif (-17,0) et la faible intention d'adoption mettent en évidence des défis systémiques de distribution et de tarification. Le succès dans cette région ne dépend pas seulement de l'efficacité de la formule, mais aussi de la résolution des goulets d'étranglement de la chaîne d'approvisionnement et de l'amélioration de l'éducation des consommateurs grâce à des preuves cliniques localisées. L'expansion stratégique doit prioriser les voies d'achat accessibles et les validations tierces autorisées pour convertir les utilisateurs passifs en défenseurs de la marque."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
